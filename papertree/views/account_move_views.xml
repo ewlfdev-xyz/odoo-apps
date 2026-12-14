@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Smart upload: always visible in the Vendor Bills list control panel. -->
+    <record id="view_in_invoice_bill_tree_papertree" model="ir.ui.view">
+        <field name="name">account.move.list.bill.papertree</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_in_invoice_bill_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_papertree_smart_upload" type="object"
+                        string="Smart upload" display="always"
+                        class="btn-secondary"
+                        groups="account.group_account_invoice"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Read bill: on draft vendor bills and refunds. -->
+    <record id="view_move_form_papertree" model="ir.ui.view">
+        <field name="name">account.move.form.papertree</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_papertree_read_bill" type="object"
+                        string="Read bill"
+                        groups="account.group_account_invoice"
+                        invisible="not id or state != 'draft' or move_type not in ('in_invoice', 'in_refund')"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

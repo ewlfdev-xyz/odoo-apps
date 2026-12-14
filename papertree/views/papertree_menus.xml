@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Accounting > Configuration > Papertree: opens the Papertree settings. -->
+    <menuitem id="menu_papertree_settings"
+              name="Papertree"
+              parent="account.menu_finance_configuration"
+              action="action_papertree_settings"
+              groups="base.group_system"
+              sequence="5"/>
+</odoo>

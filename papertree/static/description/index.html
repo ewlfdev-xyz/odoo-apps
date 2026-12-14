@@ -1,0 +1,105 @@
+<!--
+  Odoo Apps Store description for the Papertree module.
+  Copy this file to the module as static/description/index.html.
+  Same copy as ../index.html, reduced to what the store's sanitizer keeps:
+  an HTML fragment (no html/head/body), Bootstrap 5 classes, inline styles
+  with hex colours only, no <style>, no scripts, no gradients, no rgba,
+  no inline flex alignment. Images must be files inside the module.
+  Keep the two pages in sync when the copy changes.
+-->
+<section class="container" style="padding:40px 16px; color:#2a2119">
+
+  <div class="row">
+    <div class="col-12 text-center">
+      <p style="color:#8a5a2b; font-weight:700; font-size:16px; margin-bottom:8px">Smart document import for Odoo Community and Enterprise, on your server or Odoo.sh</p>
+      <h1 style="font-size:44px; font-weight:800; line-height:1.1; margin-bottom:16px">Stop retyping vendor bills.</h1>
+      <p style="font-size:19px; line-height:1.5; max-width:720px; margin:0 auto 24px">Drop in a PDF or a photo. Papertree reads it, matches it to your own vendors, products, taxes and accounts, and creates a draft bill for you to check and post.</p>
+    </div>
+  </div>
+
+  <div class="row mb-4">
+    <div class="col-12">
+      <div style="background-color:#ead8b8; border:2px solid #2a2119; border-radius:12px; padding:16px 20px; font-size:15px; line-height:1.5">
+        <b>Before you install:</b> the module is free. Bills are read by our online service, so the user's browser needs outbound HTTPS access to it. 20 bills a month are free for each database; more bills are sold as prepaid packs. Nothing is posted automatically and files are deleted after processing.
+      </div>
+    </div>
+  </div>
+
+  <div class="row text-center mb-5">
+    <div class="col-6 col-md-3 p-2"><div style="border:2px solid #2a2119; border-radius:12px; padding:14px"><b style="font-size:18px">20 bills a month</b><br>free, every month</div></div>
+    <div class="col-6 col-md-3 p-2"><div style="border:2px solid #2a2119; border-radius:12px; padding:14px"><b style="font-size:18px">No API key</b><br>and no sign-up</div></div>
+    <div class="col-6 col-md-3 p-2"><div style="border:2px solid #2a2119; border-radius:12px; padding:14px"><b style="font-size:18px">Drafts only</b><br>it never posts a bill</div></div>
+    <div class="col-6 col-md-3 p-2"><div style="border:2px solid #2a2119; border-radius:12px; padding:14px"><b style="font-size:18px">Odoo 16 to 20</b><br>Community or Enterprise</div></div>
+  </div>
+
+  <!-- TODO: screenshot of the Smart upload panel, e.g. <img src="screenshot_panel.png" class="w-100" style="border:2px solid #2a2119; border-radius:12px" alt="Smart upload panel"> -->
+
+  <div class="row mb-5">
+    <div class="col-12" style="background-color:#ead8b8; border-radius:12px; padding:28px">
+      <h2 style="font-size:30px; font-weight:800; margin-bottom:16px">Bill entry in Odoo is still a typing job.</h2>
+      <ul style="font-size:16px; line-height:1.7; margin:0">
+        <li><b>“I retype every line.”</b> Then the total is off by 9.80 and I go looking for the typo.</li>
+        <li><b>“The vendor name never matches.”</b> And I open last month’s bill to copy the tax and account.</li>
+        <li><b>“Odoo reads bills, just not on our edition.”</b> The OCR modules want my own AI key and still give me plain text.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="row mb-5">
+    <div class="col-12"><h2 style="font-size:30px; font-weight:800; margin-bottom:20px">How it works</h2></div>
+    <div class="col-md-4 p-2"><div class="h-100" style="border:2px solid #2a2119; border-radius:12px; padding:20px"><b style="font-size:18px; color:#8a5a2b">1. Drop</b><p style="margin:8px 0 0">Click <b>Smart upload</b> on Vendor Bills and drop PDFs or photos.</p></div></div>
+    <div class="col-md-4 p-2"><div class="h-100" style="border:2px solid #2a2119; border-radius:12px; padding:20px"><b style="font-size:18px; color:#8a5a2b">2. Read and match</b><p style="margin:8px 0 0">Vendor by tax number or IBAN, products by the vendor’s codes, taxes and accounts from past bills. Lines are checked against the total, duplicates flagged.</p></div></div>
+    <div class="col-md-4 p-2"><div class="h-100" style="border:2px solid #2a2119; border-radius:12px; padding:20px"><b style="font-size:18px; color:#8a5a2b">3. Ask, preview, create</b><p style="margin:8px 0 0">It asks when unsure, shows the draft beside the document, and creates a <b>draft</b> bill with the file attached. You post it.</p></div></div>
+    <div class="col-12 p-2"><p style="font-size:16px; margin:8px 0 0"><b>It learns each vendor.</b> When you post, it notes what you changed. The same change on two bills in a row becomes that vendor’s rule, stored in your Odoo.</p></div>
+  </div>
+
+  <div class="row mb-5">
+    <div class="col-12" style="background-color:#c99f6e; border-radius:12px; padding:28px; color:#2a2119">
+      <h2 style="font-size:30px; font-weight:800; margin-bottom:16px">Your books and your data</h2>
+      <ul style="font-size:16px; line-height:1.7; margin:0">
+        <li><b>Drafts only.</b> Nothing is created until you confirm, and nothing is posted.</li>
+        <li><b>Our service never connects to your database.</b> Your browser answers a fixed list of read-only lookups (vendors, vendor history, products, taxes, accounts, currencies, duplicate check) with your own user rights.</li>
+        <li><b>Every lookup is logged</b> in Odoo.</li>
+        <li><b>Files are deleted</b> when the job is done, and after 24 hours at most.</li>
+        <li><b>EU hosting</b> and a data processing agreement.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="row mb-5">
+    <div class="col-12"><h2 style="font-size:30px; font-weight:800; margin-bottom:20px">Pricing</h2></div>
+    <div class="col-md-4 p-2"><div class="h-100" style="background-color:#ead8b8; border:2px solid #2a2119; border-radius:12px; padding:20px"><b>Free</b><p style="font-size:36px; font-weight:800; margin:6px 0">$0</p>20 bills every month, per database.</div></div>
+    <div class="col-md-4 p-2"><div class="h-100" style="border:2px solid #2a2119; border-radius:12px; padding:20px"><b>100 bills</b><p style="font-size:36px; font-weight:800; margin:6px 0">$10</p>Never expires.</div></div>
+    <div class="col-md-4 p-2"><div class="h-100" style="border:2px solid #2a2119; border-radius:12px; padding:20px"><b>500 bills</b><p style="font-size:36px; font-weight:800; margin:6px 0">$40</p>Never expires.</div></div>
+    <div class="col-12 p-2"><p style="margin:0; color:#6b5d4e">No subscription and no automatic charges. Buy bills from the module’s settings.</p></div>
+  </div>
+
+  <div class="row mb-5">
+    <div class="col-12">
+      <h2 style="font-size:30px; font-weight:800; margin-bottom:16px">Install and technical notes</h2>
+      <ol style="font-size:16px; line-height:1.7">
+        <li>Install the module from Apps. No configuration is needed.</li>
+        <li>Open Accounting, Vendors, Bills and click <b>Smart upload</b>.</li>
+        <li>For a bill that arrived by email, open the draft and click <b>Read bill</b>.</li>
+      </ol>
+      <table class="table" style="font-size:15px">
+        <tr><td style="font-weight:700; width:30%">Editions</td><td>Community and Enterprise, on your own server or on Odoo.sh. Not Odoo Online.</td></tr>
+        <tr><td style="font-weight:700">Depends on</td><td>Accounting (account) only. No extra Python packages, no scheduled jobs.</td></tr>
+        <tr><td style="font-weight:700">Network</td><td>Outbound HTTPS from the browser. Nothing inbound.</td></tr>
+        <tr><td style="font-weight:700">Uninstall</td><td>Removes the button, settings and vendor rules. Your bills stay.</td></tr>
+        <tr><td style="font-weight:700">Support</td><td>info@ewlfdev.xyz</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12 text-center" style="background-color:#2a2119; color:#ffffff; border-radius:12px; padding:32px">
+      <h2 style="font-size:28px; font-weight:800; margin-bottom:10px">Your next vendor bill is a good test.</h2>
+      <p style="margin:0 0 16px">Install, drop in a bill, check the draft. The first 20 bills each month are free.</p>
+      <!-- TODO: live demo URL -->
+      <a href="#demo-link-pending" style="background-color:#ffffff; color:#2a2119; padding:12px 24px; border-radius:30px; font-weight:700; text-decoration:none">Open the live demo</a>
+      <p style="margin:20px 0 0; font-size:13px; color:#b8a993">Odoo is a trademark of Odoo S.A. Papertree is not affiliated with or endorsed by Odoo S.A.</p>
+    </div>
+  </div>
+
+</section>
