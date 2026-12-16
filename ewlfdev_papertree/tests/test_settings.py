@@ -1,6 +1,6 @@
 from odoo.tests import TransactionCase, tagged
 
-from odoo.addons.papertree.models.res_config_settings import DEFAULT_SERVICE_URL
+from odoo.addons.ewlfdev_papertree.models.res_config_settings import DEFAULT_SERVICE_URL
 
 
 @tagged("post_install", "-at_install", "papertree")
