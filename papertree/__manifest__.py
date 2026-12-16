@@ -5,9 +5,10 @@
     "description": "See static/description/index.html.",
     "version": "20.0.0.1.0",
     "category": "Accounting/Accounting",
-    "author": "ewlfdev",
+    "author": "ewlfdev.xyz",
     "website": "https://papertree.ewlfdev.xyz",
     "support": "info@ewlfdev.xyz",
+    "live_test_url": "https://demo.papertree.ewlfdev.xyz/",
     "license": "LGPL-3",
     "depends": ["account"],
     "data": [
