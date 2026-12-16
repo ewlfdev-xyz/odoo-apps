@@ -31,7 +31,7 @@ class TestPapertreeViews(TransactionCase):
             self.assertTrue(arch.xpath("//field[@name='%s']" % name), name)
 
     def test_settings_menu(self):
-        menu = self.env.ref("papertree.menu_papertree_settings")
+        menu = self.env.ref("ewlfdev_papertree.menu_papertree_settings")
         self.assertEqual(menu.parent_id, self.env.ref("account.menu_finance_configuration"))
-        self.assertEqual(menu.action, self.env.ref("papertree.action_papertree_settings"))
+        self.assertEqual(menu.action, self.env.ref("ewlfdev_papertree.action_papertree_settings"))
         self.assertEqual(menu.action.context, "{'module': 'account'}")
