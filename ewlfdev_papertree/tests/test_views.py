@@ -27,8 +27,12 @@ class TestPapertreeViews(TransactionCase):
     def test_settings_block(self):
         arch = self._arch("res.config.settings", "base.res_config_settings_view_form", "form")
         self.assertTrue(arch.xpath("//block[@id='papertree_settings']"))
-        for name in ("papertree_api_key", "papertree_service_url", "papertree_help_improve"):
+        for name in ("papertree_service_url", "papertree_help_improve"):
             self.assertTrue(arch.xpath("//field[@name='%s']" % name), name)
+        self.assertTrue(
+            arch.xpath("//block[@id='papertree_settings']//widget[@name='papertree_activation']")
+        )
+        self.assertFalse(arch.xpath("//field[@name='papertree_api_key']"))
 
     def test_settings_menu(self):
         menu = self.env.ref("ewlfdev_papertree.menu_papertree_settings")

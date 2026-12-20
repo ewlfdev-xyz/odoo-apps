@@ -6,12 +6,9 @@ DEFAULT_SERVICE_URL = "https://papertree.ewlfdev.xyz"
 class ResConfigSettings(models.TransientModel):
     _inherit = "res.config.settings"
 
-    # Placeholders. Per the design, the key is issued when the database
-    # registers with our service on install; for now it can be typed in.
-    papertree_api_key = fields.Char(
-        string="Papertree API key",
-        config_parameter="papertree.api_key",
-    )
+    # The database key isn't a settings field: the Activate button in the
+    # settings block (static/src/activation) stores it as the
+    # papertree.database_key system parameter from the browser.
     papertree_service_url = fields.Char(
         string="Papertree service URL",
         config_parameter="papertree.service_url",

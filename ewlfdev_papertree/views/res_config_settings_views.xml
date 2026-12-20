@@ -7,20 +7,18 @@
         <field name="arch" type="xml">
             <xpath expr="//block[@id='account_vendor_bills']" position="after">
                 <block title="Papertree" id="papertree_settings">
-                    <setting id="papertree_account" string="Papertree account"
+                    <setting id="papertree_activation" string="Activation"
                              help="Smart vendor bill import. 20 bills a month are free for each database.">
+                        <widget name="papertree_activation"/>
+                    </setting>
+                    <setting id="papertree_account" string="Papertree account">
                         <div class="content-group">
-                            <div class="mt16">
-                                <label for="papertree_api_key" string="API key" class="o_light_label"/>
-                                <field name="papertree_api_key" password="True" class="w-100"
-                                       placeholder="Set when the database registers"/>
-                            </div>
                             <div class="mt8">
                                 <label for="papertree_service_url" string="Service URL" class="o_light_label"/>
                                 <field name="papertree_service_url" class="w-100"/>
                             </div>
                             <div class="mt8 text-muted">
-                                Balance: shown here once the database is registered.
+                                Balance: shown here once the database is activated.
                             </div>
                             <div class="mt8">
                                 <button name="action_papertree_buy_credits" type="object"

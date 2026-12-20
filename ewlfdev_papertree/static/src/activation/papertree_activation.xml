@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+    <t t-name="ewlfdev_papertree.Activation">
+        <div class="o_papertree_activation" t-att-data-status="this.state.status">
+            <t t-if="this.state.status === 'loading' or this.state.status === 'checking'">
+                <div class="text-muted"><i class="fa fa-circle-o-notch fa-spin me-1"/>Checking activation…</div>
+            </t>
+            <t t-elif="this.state.status === 'active'">
+                <div class="text-success fw-bold"><i class="fa fa-check-circle me-1"/>Active</div>
+                <div class="text-muted small">
+                    Instance <code t-out="this.state.installationId"/>
+                    <t t-if="this.activatedOn">, activated <t t-out="this.activatedOn"/></t>
+                </div>
+            </t>
+            <t t-elif="this.state.status === 'unreachable'">
+                <div class="text-warning"><i class="fa fa-exclamation-triangle me-1"/>Activated, but Papertree couldn't be reached to check it.</div>
+                <div class="text-muted small">
+                    Instance <code t-out="this.state.installationId"/>
+                </div>
+                <button type="button" class="btn btn-link ps-0 o_papertree_retry" t-on-click="this.onRetry">Check again</button>
+            </t>
+            <t t-elif="this.state.status === 'denied'">
+                <div class="text-muted">Only administrators can activate Papertree.</div>
+            </t>
+            <t t-else="">
+                <t t-if="this.state.status === 'invalid'">
+                    <div class="text-danger mb-2"><i class="fa fa-times-circle me-1"/>Papertree doesn't recognise this database's key. Activate it again.</div>
+                </t>
+                <t t-else="">
+                    <div class="mb-2">This database isn't activated yet.</div>
+                </t>
+                <button type="button" class="btn btn-primary o_papertree_activate"
+                        t-att-disabled="this.state.status === 'activating'"
+                        t-on-click="this.onActivate">
+                    <t t-if="this.state.status === 'activating'"><i class="fa fa-circle-o-notch fa-spin me-1"/>Activating…</t>
+                    <t t-else="">Activate</t>
+                </button>
+                <div t-if="this.state.error" class="text-danger small mt-2 o_papertree_error" t-out="this.state.error"/>
+                <div class="text-muted small mt-2">
+                    Activating registers this database with Papertree. It sends the database ID, name,
+                    creation date and web address, and the Odoo and module versions. Nothing else is sent.
+                    <a href="https://ewlfdev.xyz/privacy" target="_blank" rel="noopener">Privacy policy</a>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>
